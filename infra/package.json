@@ -1,0 +1,31 @@
+{
+  "name": "aws-agentcore-cdk-demo",
+  "version": "1.0.0",
+  "description": "AWS Bedrock AgentCore CDK Infrastructure Demo",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "test:unit": "jest --testPathPattern=unit",
+    "test:e2e": "jest --testPathPattern=e2e --runInBand",
+    "cdk": "cdk"
+  },
+  "devDependencies": {
+    "@types/jest": "29.5.14",
+    "@types/node": "20.17.12",
+    "aws-cdk": "2.1102.0",
+    "aws-sdk-client-mock": "4.1.0",
+    "jest": "29.7.0",
+    "ts-jest": "29.2.5",
+    "ts-node": "10.9.2",
+    "typescript": "5.4.5"
+  },
+  "dependencies": {
+    "@aws-cdk/aws-bedrock-agentcore-alpha": "2.235.1-alpha.0",
+    "@aws-sdk/client-cloudformation": "3.535.0",
+    "aws-cdk-lib": "2.235.1",
+    "constructs": "10.4.2",
+    "dotenv": "16.3.1",
+    "source-map-support": "0.5.21"
+  }
+}
