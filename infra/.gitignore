@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.DS_Store
+*.swp
+*.swo
+*~
+.env
+.env.local
+coverage/
+.nyc_output/
+cdk.out/
+*.crt
+*.key
+*.pem
+.vscode/
+.idea/
+__pycache__/
